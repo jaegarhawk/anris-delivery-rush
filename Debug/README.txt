@@ -1,4 +1,5 @@
-Happy birthday. Added this in case I forgot to include instructions in the game.
+Anri's Delivery Rush - Collect Envelopes and Defeat Enemies to increase your score.
 
 WASD - Move
 J - Attack
+
