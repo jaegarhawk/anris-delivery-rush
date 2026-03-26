@@ -1,0 +1,79 @@
+﻿  CameraController.cpp
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\CameraController.cpp(10,61): warning C4244: '+=': conversion from 'float' to 'int', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\CameraController.cpp(11,61): warning C4244: '+=': conversion from 'float' to 'int', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\CameraController.cpp(14,23): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\CameraController.cpp(15,23): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+  bullet.cpp
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\bullet.cpp(15,13): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\bullet.cpp(16,13): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  character.cpp
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\character.cpp(13,51): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\character.cpp(14,51): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\character.cpp(22,32): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+  entity.cpp
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\entity.cpp(94,21): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\entity.cpp(95,21): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\entity.cpp(151,42): warning C4244: '+=': conversion from 'float' to 'int', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\entity.cpp(152,42): warning C4244: '+=': conversion from 'float' to 'int', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\entity.cpp(157,32): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\entity.cpp(290,26): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\entity.cpp(291,40): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\entity.cpp(295,41): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\entity.cpp(296,25): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\entity.cpp(300,26): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\entity.cpp(301,40): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\entity.cpp(305,41): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\entity.cpp(306,25): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\entity.cpp(384,10): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\entity.cpp(390,10): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\entity.cpp(396,10): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\entity.cpp(449,12): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\entity.cpp(450,12): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\entity.cpp(452,12): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\entity.cpp(453,12): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+  envelope.cpp
+  game.cpp
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(81,34): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(82,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(99,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(100,26): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(106,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(107,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(116,26): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(117,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(123,38): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(124,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(133,40): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(430,29): warning C4305: '=': truncation from 'double' to 'float'
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(484,20): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  glob.cpp
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\glob.cpp(39,28): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\glob.cpp(40,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\glob.cpp(84,24): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\glob.cpp(101,15): warning C4552: '-': result of expression not used
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\glob.cpp(300,25): warning C4305: '=': truncation from 'double' to 'float'
+  hero.cpp
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\hero.cpp(44,28): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\hero.cpp(45,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\hero.cpp(131,28): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\hero.cpp(132,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  hpbar.cpp
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\hpbar.cpp(14,52): warning C4838: conversion from 'float' to 'int' requires a narrowing conversion
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\hpbar.cpp(14,52): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  keyboardInput.cpp
+  main.cpp
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\main.cpp(12,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  roundking.cpp
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\roundking.cpp(32,28): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\roundking.cpp(33,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\roundking.cpp(93,59): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\roundking.cpp(93,51): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\roundking.cpp(309,83): warning C4551: function call missing argument list
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\roundking.cpp(320,25): warning C4305: '=': truncation from 'double' to 'float'
+  wall.cpp
+  Generating code
+  4 of 1183 functions ( 0.3%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    1 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  HackSlashSDL2.vcxproj -> E:\Side Projects\CyborgBattle\HackSlashSDL2\Release\AnrisDeliveryRush.exe

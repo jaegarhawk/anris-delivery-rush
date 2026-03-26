@@ -1,0 +1,15 @@
+﻿  game.cpp
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(81,34): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(82,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(99,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(100,26): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(106,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(107,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(116,26): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(117,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(123,38): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(124,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(133,40): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(429,29): warning C4305: '=': truncation from 'double' to 'float'
+E:\Side Projects\CyborgBattle\HackSlashSDL2\HackSlashSDL2\game.cpp(476,20): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  HackSlashSDL2.vcxproj -> E:\Side Projects\CyborgBattle\HackSlashSDL2\Debug\HackSlashSDL2.exe
