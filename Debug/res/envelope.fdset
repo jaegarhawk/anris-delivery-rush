@@ -1,0 +1,10 @@
+envelope.png
+animations: 1
+envelope
+frames: 1
+frame
+clip: 0 10 32 22
+offset: 0 0
+duration: 0.5
+index: 0
+collisionBox: 2 1 29 21

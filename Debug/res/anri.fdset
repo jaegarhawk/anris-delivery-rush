@@ -1,0 +1,258 @@
+anri.png
+animations: 13
+idleUp
+frames: 1
+frame
+clip: 8 97 33 48
+offset: 16 46
+duration: 0.1
+index: 0
+collisionBox: 5 0 22 47
+idleDown
+frames: 1
+frame
+clip: 10 0 26 49
+offset: 13 46
+duration: 0.1
+index: 0
+collisionBox: 2 1 21 47
+idleLeft
+frames: 1
+frame
+clip: 604 49 24 47
+offset: 12 45
+duration: 0.1
+index: 0
+collisionBox: 2 0 19 47
+idleRight
+frames: 1
+frame
+clip: 13 49 21 47
+offset: 10 45
+duration: 0.1
+index: 0
+hitBox: 1 0 19 47
+up
+frames: 4
+frame
+clip: 60 97 24 46
+offset: 12 42
+duration: 0.1
+index: 0
+collisionBox: 3 0 19 43
+frame
+clip: 107 97 23 44
+offset: 12 42
+duration: 0.1
+index: 1
+collisionBox: 2 1 20 42
+frame
+clip: 158 96 21 47
+offset: 12 42
+duration: 0.1
+index: 2
+collisionBox: 1 1 18 43
+frame
+clip: 204 97 25 43
+offset: 12 42
+duration: 0.1
+index: 3
+collisionBox: 3 1 20 42
+down
+frames: 4
+frame
+clip: 60 1 23 45
+offset: 12 42
+duration: 0.1
+index: 0
+collisionBox: 1 0 21 45
+frame
+clip: 107 1 25 47
+offset: 12 42
+duration: 0.1
+index: 1
+collisionBox: 2 1 22 45
+frame
+clip: 155 1 24 44
+offset: 12 42
+duration: 0.1
+index: 2
+collisionBox: 2 0 21 43
+frame
+clip: 204 2 22 44
+offset: 12 42
+duration: 0.1
+index: 3
+collisionBox: 1 0 20 43
+left
+frames: 4
+frame
+clip: 555 48 22 48
+offset: 12 42
+duration: 0.1
+index: 0
+collisionBox: 3 1 18 47
+frame
+clip: 506 49 28 47
+offset: 12 42
+duration: 0.1
+index: 1
+collisionBox: 3 1 24 46
+frame
+clip: 453 47 30 48
+offset: 12 42
+duration: 0.1
+index: 2
+collisionBox: 2 2 25 45
+frame
+clip: 411 48 21 49
+offset: 12 42
+duration: 0.1
+index: 3
+collisionBox: 4 1 15 48
+right
+frames: 4
+frame
+clip: 60 49 26 47
+offset: 12 42
+duration: 0.1
+index: 0
+collisionBox: 3 0 21 47
+frame
+clip: 106 49 27 48
+offset: 12 42
+duration: 0.1
+index: 1
+collisionBox: 2 1 23 46
+frame
+clip: 157 48 29 49
+offset: 12 42
+duration: 0.1
+index: 2
+collisionBox: 3 1 25 47
+frame
+clip: 204 49 25 47
+offset: 12 42
+duration: 0.1
+index: 3
+collisionBox: 4 1 20 46
+punchUp
+frames: 3
+frame
+clip: 2 241 38 50
+offset: 12 42
+duration: 0.1
+index: 0
+collisionBox: 8 0 26 48
+frame
+clip: 57 241 30 50
+offset: 12 42
+duration: 0.2
+index: 1
+collisionBox: 3 0 23 48
+frame
+clip: 105 240 28 49
+offset: 12 42
+duration: 0.1
+index: 2
+collisionBox: 5 16 21 30
+hitBox: 2 -17 23 34
+damage: 10
+punchDown
+frames: 3
+frame
+clip: 9 145 39 47
+offset: 12 42
+duration: 0.1
+index: 0
+collisionBox: 4 0 22 47
+frame
+clip: 60 144 26 49
+offset: 12 42
+duration: 0.2
+index: 1
+collisionBox: 2 1 20 47
+frame
+clip: 107 143 25 48
+offset: 12 42
+duration: 0.1
+index: 2
+collisionBox: 4 2 17 29
+hitBox: -4 24 30 34
+damage: 10
+punchLeft
+frames: 3
+frame
+clip: 600 193 38 47
+offset: 12 42
+duration: 0.1
+index: 0
+collisionBox: 6 0 22 47
+frame
+clip: 554 193 28 48
+offset: 12 42
+duration: 0.2
+index: 1
+collisionBox: 4 0 -3 61
+frame
+clip: 494 191 41 49
+offset: 12 42
+duration: 0.1
+index: 2
+collisionBox: 16 2 20 45
+hitBox: -24 7 37 24
+damage: 10
+punchRight
+frames: 3
+frame
+clip: 1 193 34 48
+offset: 12 42
+duration: 0.1
+index: 0
+collisionBox: 12 0 20 47
+frame
+clip: 57 193 27 47
+offset: 12 42
+duration: 0.2
+index: 1
+collisionBox: 6 0 19 47
+frame
+clip: 105 193 42 47
+offset: 12 42
+duration: 0.1
+index: 2
+collisionBox: 4 1 20 46
+hitBox: 26 1 19 30
+damage: 10
+die
+frames: 6
+frame
+clip: 10 303 28 30
+offset: 12 32
+duration: 0.5
+index: 0
+frame
+clip: 8 346 33 37
+offset: 12 32
+duration: 0.5
+index: 1
+frame
+clip: 11 392 30 36
+offset: 12 32
+duration: 0.5
+index: 2
+frame
+clip: 13 440 29 34
+offset: 12 32
+duration: 0.5
+index: 3
+frame
+clip: 156 438 33 36
+offset: 12 32
+duration: 0.5
+index: 4
+frame
+clip: 351 435 -236 144
+offset: 0 0
+duration: 0.5
+index: 5
